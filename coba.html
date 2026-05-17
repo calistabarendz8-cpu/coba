@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio Journey - Story</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#6366F1',
+                        secondary: '#8B5CF6',
+                        dark: '#1E1B4B',
+                        light: '#E0E7FF',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .text-gradient {
+                background-clip: text;
+                -webkit-background-clip: text;
+                color: transparent;
+                background-image: linear-gradient(to right, #6366F1, #8B5CF6);
+            }
+            .card-shadow {
+                box-shadow: 0 10px 25px -5px rgba(99, 102, 241, 0.1), 0 8px 10px -6px rgba(99, 102, 241, 0.05);
+            }
+        }
+    </style>
+</head>
+<body class="bg-gradient-to-br from-slate-900 to-dark text-white min-h-screen">
+    <!-- Navigation -->
+    <nav class="fixed w-full top-0 z-50 bg-slate-900/80 backdrop-blur-md border-b border-slate-800">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-xl font-bold text-gradient">My Journey</div>
+            <div class="hidden md:flex gap-8">
+                <a href="#home" class="hover:text-primary transition-colors">Home</a>
+                <a href="#story" class="hover:text-primary transition-colors">My Story</a>
+                <a href="#lesson" class="hover:text-primary transition-colors">Lesson Learned</a>
+            </div>
+            <button class="md:hidden text-xl"><i class="fa fa-bars"></i></button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="pt-32 pb-20 px-6">
+        <div class="container mx-auto max-w-4xl text-center">
+            <h1 class="text-[clamp(2rem,5vw,3.5rem)] font-bold mb-6 leading-tight">
+                Creating My <span class="text-gradient">Portfolio</span> Journey
+            </h1>
+            <p class="text-slate-300 text-[clamp(1rem,2vw,1.25rem)] max-w-2xl mx-auto">
+                A story of hard work, challenges, and learning from experience
+            </p>
+            <div class="mt-12 flex justify-center gap-4">
+                <a href="#story" class="bg-primary hover:bg-primary/90 px-8 py-3 rounded-lg font-medium transition-all transform hover:-translate-y-1">
+                    Read My Story <i class="fa fa-arrow-down ml-2"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Story Section -->
+    <section id="story" class="py-20 px-6 bg-slate-900/50">
+        <div class="container mx-auto max-w-4xl">
+            <h2 class="text-[clamp(1.75rem,3vw,2.5rem)] font-bold text-center mb-16 text-gradient">My Experience</h2>
+            
+            <div class="space-y-10">
+                <!-- Part 1 -->
+                <div class="bg-slate-800/40 p-8 rounded-xl card-shadow border border-slate-700/50 transition-transform hover:-translate-y-1 duration-300">
+                    <div class="flex items-start gap-4 mb-4">
+                        <div class="w-10 h-10 rounded-full bg-primary/20 flex items-center justify-center text-primary">
+                            <i class="fa fa-calendar"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold">April 13–17, 2026</h3>
+                    </div>
+                    <p class="text-slate-300 leading-relaxed">
+                        On April 13–17, 2026, I started creating designs in Figma to build my portfolio. The subject teacher for this design assignment is Mr. Bagus Pambudi, while the coding part is handled by Ms. Uli. At that time, most of my classmates and I hadn't finished our works yet, even though the submission deadline was set for April 17. However, Mr. Bagus instructed us to stay in the department building from morning until evening to complete the task, as that day – Wednesday, April 6 – was the final deadline for submitting our design works.
+                    </p>
+                </div>
+
+                <!-- Part 2 -->
+                <div class="bg-slate-800/40 p-8 rounded-xl card-shadow border border-slate-700/50 transition-transform hover:-translate-y-1 duration-300">
+                    <div class="flex items-start gap-4 mb-4">
+                        <div class="w-10 h-10 rounded-full bg-secondary/20 flex items-center justify-center text-secondary">
+                            <i class="fa fa-lightbulb-o"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold">Challenges and Improvements</h3>
+                    </div>
+                    <p class="text-slate-300 leading-relaxed mb-4">
+                        When I heard this instruction from Mr. Bagus, I felt a mix of emotions. My Figma design was still incomplete and not yet finished. Once we received the order, I immediately focused on working on it with all my effort and dedication. While working, I felt happy because I was able to choose and set the background colors exactly as I wanted.
+                    </p>
+                    <p class="text-slate-300 leading-relaxed mb-4">
+                        During Ms. Uli’s class hours, that was the time when we had to get approval for our works. As one by one of my classmates finished their tasks, before submitting and printing their designs, they were required to show their works to Ms. Uli for approval. When it was my turn, my design was not approved because the color tones I used were too dark and dull.
+                    </p>
+                    <p class="text-slate-300 leading-relaxed mb-4">
+                        I felt really disappointed and sad after hearing that, as I had revised my design many times already because I was not satisfied with how it looked. But I did not give up, since this project was our final collaborative task as Grade 10 students, and I really wanted my design to turn out beautiful and high-quality. Without wasting any time, I revised and completed my work once again, and finally, my design was approved. I felt so relieved and happy at that moment.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lesson Section -->
+    <section id="lesson" class="py-20 px-6">
+        <div class="container mx-auto max-w-4xl">
+            <h2 class="text-[clamp(1.75rem,3vw,2.5rem)] font-bold text-center mb-16 text-gradient">Lesson Learned</h2>
+            
+            <div class="bg-gradient-to-br from-primary/10 to-secondary/10 p-8 rounded-2xl card-shadow border border-primary/20">
+                <div class="space-y-6">
+                    <p class="text-slate-200 leading-relaxed text-lg">
+                        From this experience of creating designs in Figma, I learned important lessons:
+                    </p>
+                    <ul class="space-y-4 text-slate-300">
+                        <li class="flex gap-3">
+                            <i class="fa fa-check-circle text-primary mt-1 text-lg"></i>
+                            <span>never put off your work until later, and never underestimate or ignore instructions given by your teachers.</span>
+                        </li>
+                        <li class="flex gap-3">
+                            <i class="fa fa-check-circle text-primary mt-1 text-lg"></i>
+                            <span>Doing so will only make you feel stressed, anxious, and worried when the deadline approaches.</span>
+                        </li>
+                        <li class="flex gap-3">
+                            <i class="fa fa-check-circle text-primary mt-1 text-lg"></i>
+                            <span>Also, do not treat assignments or instructions as something you can just listen to and then delay doing.</span>
+                        </li>
+                        <li class="flex gap-3">
+                            <i class="fa fa-check-circle text-primary mt-1 text-lg"></i>
+                            <span>Based on my own experience, this kind of attitude will only bring disadvantages and problems to yourself.</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 border-t border-slate-800 py-10 px-6">
+        <div class="container mx-auto max-w-4xl text-center">
+            <p class="text-slate-400 mb-4">Created with dedication and effort</p>
+            <p class="text-slate-500 text-sm">© 2026 My Portfolio Journey | All Rights Reserved</p>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Navbar scroll effect
+        window.addEventListener('scroll', function() {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 50) {
+                nav.classList.add('shadow-md');
+            } else {
+                nav.classList.remove('shadow-md');
+            }
+        });
+    </script>
+</body>
+</html>
